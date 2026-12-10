@@ -154,6 +154,8 @@ Visual design: bar, donut, pie, stacked column, area, scatter, and table visuals
 Time-series analysis: monthly trends with a date hierarchy
 Data storytelling: a clear overview-to-detail flow for non-technical readers
 
+# Dashboard Screen shoots
+
 <img width="1409" height="800" alt="Page 1" src="https://github.com/user-attachments/assets/bc58add7-a10c-4a77-b83a-891eb80d4978" />
 <img width="1412" height="794" alt="Page2" src="https://github.com/user-attachments/assets/66db4c96-dd39-480d-9fa3-eb49cd4e84ed" />
 <img width="1411" height="796" alt="PAGE3" src="https://github.com/user-attachments/assets/40b72474-08f1-4d91-996d-427246a18075" />
