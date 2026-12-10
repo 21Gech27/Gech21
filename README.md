@@ -62,3 +62,87 @@ The main objective of this project is to demonstrate practical skills in data cl
 <img width="610" height="781" alt="SQL2" src="https://github.com/user-attachments/assets/e0f798ff-1d57-4ecb-a065-bd245a85a486" />
 <img width="607" height="660" alt="sql1" src="https://github.com/user-attachments/assets/22a56d3f-ffda-4641-939a-e2be0dfa78cf" />
 
+Healthcare Analytics Dashboard (Power BI)
+
+An interactive, 3-page Power BI dashboard that analyzes hospital admissions, patient demographics, and billing across ~55K admissions and $1.40bn in total billing (2019-2024). 
+It takes a reader from the big picture, to patient-level detail, to financial and hospital performance.
+
+Project Goals
+Give a quick, high-level view of hospital activity through KPIs and trends
+Understand who the patients are (age, gender, condition, test results, medication)
+Compare billing across insurers, medical conditions, admission types, and hospitals
+Let users explore the data themselves with slicers and drill-down tables.
+
+Dashboard Pages
+Page 1: Healthcare Overview
+
+A summary page with KPI cards and core trends.
+
+KPI	Value
+Total Admissions	55K
+Total Billing	$1.40bn
+Average Billing	$25.54K
+Average Patient Age	51.54
+Average Length of Stay	15.50 days
+Total Hospitals	40K
+
+Visuals: 
+admissions by medical condition, 
+patient distribution by gender, 
+admissions by admission type (Elective / Urgent / Emergency), 
+and monthly admission trends from 2019 to 2024.
+
+Slicers: Date of Admission, 
+Gender, 
+Medical Condition, 
+Admission Type, 
+Insurance Provider, 
+Test Results.
+
+Page 2: Patient & Medical Analysis
+
+A closer look at patients and treatment.
+
+Visuals: 
+patient age distribution, 
+patient test results,
+medication distribution, 
+average length of stay by condition, 
+age vs. billing amount (scatter plot), and 
+average billing by admission type and medical condition.
+
+Page 3: Financial & Hospital Analysis
+
+Where the money comes from and which hospitals carry the load.
+
+Visuals: 
+total billing by insurance provider,
+average billing by medical condition, 
+Top 10 hospitals by admissions and by billing, 
+average length of stay for the top 10 hospitals, and
+detailed condition and hospital tables with totals.
+
+Key Insights
+Admissions are evenly spread across six conditions (Arthritis, Diabetes, Hypertension, Obesity, Cancer, Asthma), each at about 9K.
+Gender split is close to 50/50 (Female 49.98%, Male 50.02%).
+Admission types are balanced across Elective, Urgent, and Emergency.
+Admissions are stable over time, at roughly 1K per month from 2019 to 2023.
+Age: admissions peak between ages 31 and 75 (about 12K per group); ages 0-18 account for under 1K.
+Test results are split almost equally: Abnormal 33.5%, Normal 33.4%, Inconclusive 33.1%.
+Length of stay averages 15.4 to 15.7 days across all conditions.
+Billing is consistent: averages sit around $25-26K across conditions and admission types, and insurers each contribute about $0.28bn (Cigna $284.33M to Aetna $276.50M).
+Top hospitals: LLC Smith leads in volume (44 admissions); Johnson PLC leads in billing (about $1.08M).
+Long tail: many hospitals have only 1-2 admissions, so volume is spread across a very large number of facilities.
+
+Tools & Skills
+Power BI Desktop: report design, data model, KPI cards, slicers, drill-down tables
+DAX: measures for admissions, billing, average age, and length of stay
+Data modeling: patient, hospital, billing, and insurance fields in one model
+Visual design: bar, donut, pie, stacked column, area, scatter, and table visuals matched to each question
+Time-series analysis: monthly trends with a date hierarchy
+Data storytelling: a clear overview-to-detail flow for non-technical readers
+<img width="1409" height="800" alt="Page 1" src="https://github.com/user-attachments/assets/bc58add7-a10c-4a77-b83a-891eb80d4978" />
+<img width="1412" height="794" alt="Page2" src="https://github.com/user-attachments/assets/66db4c96-dd39-480d-9fa3-eb49cd4e84ed" />
+<img width="1411" height="796" alt="PAGE3" src="https://github.com/user-attachments/assets/40b72474-08f1-4d91-996d-427246a18075" />
+
+
