@@ -61,8 +61,8 @@ The main objective of this project is to demonstrate practical skills in data cl
 <img width="606" height="729" alt="SQL3" src="https://github.com/user-attachments/assets/e6208fde-0558-42a4-9443-30585c7a04f4" />
 <img width="610" height="781" alt="SQL2" src="https://github.com/user-attachments/assets/e0f798ff-1d57-4ecb-a065-bd245a85a486" />
 <img width="607" height="660" alt="sql1" src="https://github.com/user-attachments/assets/22a56d3f-ffda-4641-939a-e2be0dfa78cf" />
-
-Healthcare Analytics Dashboard (Power BI)
+Project two Healthcare Analytics Using Python, SQL, and Power Bi
+ Healthcare Analytics Dashboard (Power BI)
 
 An interactive, 3-page Power BI dashboard that analyzes hospital admissions, patient demographics, and billing across ~55K admissions and $1.40bn in total billing (2019-2024). 
 It takes a reader from the big picture, to patient-level detail, to financial and hospital performance.
@@ -135,6 +135,7 @@ Top hospitals: LLC Smith leads in volume (44 admissions); Johnson PLC leads in b
 Long tail: many hospitals have only 1-2 admissions, so volume is spread across a very large number of facilities.
 
 Tools & Skills
+
 Power BI Desktop: report design, data model, KPI cards, slicers, drill-down tables
 DAX: measures for admissions, billing, average age, and length of stay
 Data modeling: patient, hospital, billing, and insurance fields in one model
