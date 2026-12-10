@@ -54,14 +54,14 @@ The main objective of this project is to demonstrate practical skills in data cl
 
     🗄️ SQL Queries Screenshot from  the first to the last
     
-    <img width="607" height="660" alt="sql1" src="https://github.com/user-attachments/assets/22a56d3f-ffda-4641-939a-e2be0dfa78cf" />
-    <img width="610" height="781" alt="SQL2" src="https://github.com/user-attachments/assets/e0f798ff-1d57-4ecb-a065-bd245a85a486" />
-    <img width="606" height="729" alt="SQL3" src="https://github.com/user-attachments/assets/e6208fde-0558-42a4-9443-30585c7a04f4" />
-    <img width="546" height="829" alt="SQL4" src="https://github.com/user-attachments/assets/b727b2aa-3aae-4fee-b5b1-74b10005f5be" />
-    <img width="689" height="855" alt="SQL5" src="https://github.com/user-attachments/assets/b68991d2-7b16-4d96-9787-3417ef5f3731" />
-    <img width="608" height="710" alt="SQL6" src="https://github.com/user-attachments/assets/fb548f47-b02c-49f8-84b7-d2f85a1f3a4f" />
-    <img width="609" height="739" alt="SQL7" src="https://github.com/user-attachments/assets/41e6d88a-fe2a-46e0-b0d0-340c604d035f" />
-    <img width="606" height="591" alt="SQL8" src="https://github.com/user-attachments/assets/dc564846-cdfc-495e-aec3-9d4314807db3" />
+ <img width="607" height="660" alt="sql1" src="https://github.com/user-attachments/assets/6be429e2-b44d-4d85-9bcf-84afab7619d1" />
+ <img width="610" height="781" alt="SQL2" src="https://github.com/user-attachments/assets/eefb14f8-9e15-4c1c-948d-112024418a0b" />
+ <img width="606" height="729" alt="SQL3" src="https://github.com/user-attachments/assets/343b352e-b8c8-4a35-ba47-d9b3f3247f57" />
+ <img width="546" height="829" alt="SQL4" src="https://github.com/user-attachments/assets/ff3cc88a-66cb-43b2-b076-9f79a339a534" />
+ <img width="689" height="855" alt="SQL5" src="https://github.com/user-attachments/assets/7465d1b3-cb51-42ef-8ba6-3fcea6ab1a1b" />
+ <img width="608" height="710" alt="SQL6" src="https://github.com/user-attachments/assets/129f954e-64a3-4947-9fd5-39aa170bcbcc" />
+ <img width="609" height="739" alt="SQL7" src="https://github.com/user-attachments/assets/1a9ac8db-a819-4a60-afd4-933da8b97b6c" />
+ <img width="606" height="591" alt="SQL8" src="https://github.com/user-attachments/assets/d0ab8a9d-b23e-4d2d-8f99-3fc94bf234ae" />
 
 # Project two: Healthcare Analytics Using Python |SQL| Power BI
 
@@ -70,7 +70,7 @@ The main objective of this project is to demonstrate practical skills in data cl
 An interactive, 3-page Power BI dashboard that analyzes hospital admissions, patient demographics, and billing across ~55K admissions and $1.40bn in total billing (2019-2024). 
 It takes a reader from the big picture, to patient-level detail, to financial and hospital performance.
 
-#Project Goals
+# Project Goals
 
 Give a quick, high-level view of hospital activity through KPIs and trends
 Understand who the patients are (age, gender, condition, test results, medication)
@@ -98,7 +98,7 @@ patient distribution by gender,
 admissions by admission type (Elective / Urgent / Emergency), 
 and monthly admission trends from 2019 to 2024.
 
-Slicers: 
+# Slicers: 
 
 Date of Admission, 
 Gender, 
@@ -107,11 +107,11 @@ Admission Type,
 Insurance Provider, 
 Test Results.
 
-#Page 2: Patient & Medical Analysis
+# Page 2: Patient & Medical Analysis
 
 A closer look at patients and treatment.
 
-#Visuals: 
+# Visuals: 
 
 patient age distribution, 
 patient test results,
