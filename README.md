@@ -79,7 +79,7 @@ Let users explore the data themselves with slicers and drill-down tables.
 
 # Dashboard Pages
 
-Page 1: Healthcare Overview
+# Page 1: Healthcare Overview
 
 A summary page with KPI cards and core trends.
 
